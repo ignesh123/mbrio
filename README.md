@@ -7,13 +7,15 @@ approved or deleted by you.
 
 Built by **Ignesh Sri Vacchav** — B.Tech CSE (AI), SRM Ramapuram, Chennai.
 
-![MBRIO home](docs/screenshots/home.svg)
+![MBRIO home](docs/screenshots/home.png)
 
 | Memory graph | Retrieval inspector |
 |---|---|
-| ![Memory graph](docs/screenshots/memory-graph.svg) | ![Retrieval](docs/screenshots/retrieval.svg) |
+| ![Memory graph](docs/screenshots/memory-graph.png) | ![Retrieval](docs/screenshots/retrieval.png) |
 | Memory dashboard | Voice |
-| ![Dashboard](docs/screenshots/memory-dashboard.svg) | ![Voice](docs/screenshots/voice.svg) |
+| ![Dashboard](docs/screenshots/memory-dashboard.png) | ![Voice](docs/screenshots/voice.png) |
+
+![System status](docs/screenshots/system.png)
 
 > Labelled demo screens based on the actual UI (fictional data).
 
