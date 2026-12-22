@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+# Local memory / personal data — never commit
+data/
+memory.json
+*.local.json
+.DS_Store

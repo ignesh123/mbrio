@@ -1,0 +1,2 @@
+# No dependencies — Mbrio uses only the Python standard library.
+# Optional OpenAI replies use urllib and the OPENAI_API_KEY env var.
