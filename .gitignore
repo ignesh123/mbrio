@@ -1,11 +1,10 @@
+node_modules/
+dist/
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.venv/
-venv/
+*.pyc
 .env
-# Local memory / personal data — never commit
-data/
+*.db
+*.db-wal
+*.db-shm
 memory.json
-*.local.json
-.DS_Store
+data/
